@@ -1,342 +1,458 @@
 
+<!-- ============================================== -->
+<!-- KARTIK UNDE | DEVELOPER PORTFOLIO               -->
+<!-- ============================================== -->
+
 <div align="center">
 
-# KARTIK UNDE
+# K A R T I K &nbsp; U N D E
 
-### Software Developer | AI & Generative AI Enthusiast
+### Software Engineering · Artificial Intelligence · Full-Stack Development
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=3B82F6&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;AI+%26+Full-Stack+Development;Building+Intelligent+Software+Solutions;Hackathon+Winner+%7C+Team+Leader" alt="Developer Introduction"/>
+`COMPUTER SCIENCE ENGINEERING STUDENT`
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-five-gamma.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-unde-a98bb1305)
-[![Email](https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kartikunde152005@gmail.com)
+<br>
 
-**Maharashtra, India | B.Tech Computer Science Engineering | 2024–2028**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+Intelligent+Software+Solutions;Generative+AI+and+Full-Stack+Development;Turning+Complex+Problems+Into+Solutions" alt="Building intelligent software solutions"/>
+
+<br>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-five-gamma.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-unde-a98bb1305)
+[![Email](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kartikunde152005@gmail.com)
+
+![Status](https://img.shields.io/badge/Status-Open_to_Internships-238636?style=flat-square)
+
+**Sanjivani University · Maharashtra, India · Class of 2028**
+
+<br>
+
+[About](#about) ·
+[Experience](#experience) ·
+[Projects](#selected-work) ·
+[Skills](#technology-stack) ·
+[Achievements](#recognition) ·
+[Certifications](#certifications)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I am a Computer Science Engineering student at **Sanjivani University** with hands-on experience in software development, Generative AI applications, and real-time IoT systems.
+I am a third-year Computer Science Engineering student with hands-on experience in Generative AI, software development, computer vision and real-time IoT systems.
 
-My interests lie at the intersection of Artificial Intelligence and Software Engineering, with a focus on building reliable, scalable, and practical technology solutions.
+I enjoy transforming complex problems into practical technology solutions through intelligent automation, reliable software architecture and collaborative development.
 
-I have worked on AI-powered business automation, energy monitoring systems, computer vision applications, and sustainable technology projects. Through internships and competitive hackathons, I have developed experience in technical problem-solving, collaborative development, and project leadership.
+My goal is to build software that creates meaningful real-world impact.
 
-- **Primary Interests:** Artificial Intelligence, Generative AI, Full-Stack Development, Machine Learning, Cybersecurity and Open Source.
-- **Current Focus:** Data Structures and Algorithms, AI Engineering and Software Development.
-- **Professional Interests:** Software Engineering and AI Engineering internships.
-- **Approach:** Continuous learning, practical implementation and collaborative problem-solving.
+<div align="center">
+
+| **03** | **05** | **01** |
+|:---:|:---:|:---:|
+| Winning Projects | Featured Projects | AI Internship |
+
+</div>
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Kartik Unde"
+        self.education = "B.Tech Computer Science Engineering"
+        self.university = "Sanjivani University"
+        self.location = "Maharashtra, India"
+
+        self.interests = [
+            "Artificial Intelligence",
+            "Generative AI",
+            "Full-Stack Development",
+            "Machine Learning",
+            "Cybersecurity",
+            "Open Source"
+        ]
+
+        self.current_focus = [
+            "Data Structures and Algorithms",
+            "AI Engineering",
+            "Software Development"
+        ]
+
+    def mission(self):
+        return "Build with purpose. Engineer for impact."
+
+
+developer = Developer()
+```
 
 ---
 
-## Professional Experience
+## Experience
 
 ### Ethara.ai
 
 **LLM Post Intern**  
-February 2026 – May 2026 | Remote
+`February 2026 – May 2026` · `Remote`
 
-- Developed and tested AI-powered applications using Large Language Models.
-- Refined prompt engineering pipelines to improve response reliability and consistency.
-- Collaborated with the development team to integrate and evaluate Generative AI features.
-- Contributed to optimizing AI applications for production usability.
+Worked on Generative AI applications and Large Language Model integration with a focus on improving application reliability and usability.
 
-**Domain:** Generative AI · Large Language Models · Prompt Engineering · AI Application Development
+- Developed and tested LLM-powered applications.
+- Refined prompt pipelines to improve response consistency.
+- Collaborated with developers to integrate Generative AI features.
+- Evaluated and optimized AI applications for production usability.
+
+**Technical Areas**
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-0D1117?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-0D1117?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0D1117?style=flat-square)
+![AI Development](https://img.shields.io/badge/AI_Development-0D1117?style=flat-square)
 
 ---
 
-## Featured Projects
+## Selected Work
 
-### 01 — VyaparPilot AI
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**First Track Winner — Pragyan National Hackathon**
+<h3>01. VyaparPilot AI</h3>
 
-An AI-powered business automation platform designed to streamline quotation generation for Micro, Small and Medium Enterprises.
+<strong>First Track Winner</strong>
 
-The system processes customer enquiries from WhatsApp and email and generates GST-compliant quotations with deterministic pricing, inventory validation and margin guardrails.
+<p>Pragyan National Hackathon</p>
 
-**Key Contributions**
+<p>AI-powered quotation and business automation platform for MSMEs with deterministic pricing, GST compliance and inventory guardrails.</p>
 
-- AI-powered customer enquiry processing.
-- Automated quotation generation.
-- Business rule-based pricing and validation.
+<code>FastAPI</code>
+<code>React</code>
+<code>TypeScript</code>
+<code>Gemini API</code>
+<code>Docker</code>
+
+<p>
+<a href="https://github.com/Kartikunde/VyaparPilot">View Repository →</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02. Microgrid Monitoring</h3>
+
+<strong>First Prize</strong>
+
+<p>Ignite Startup Pitching Competition</p>
+
+<p>Real-time IoT telemetry dashboard for monitoring voltage, current, power consumption and energy system status.</p>
+
+<code>IoT</code>
+<code>HTML</code>
+<code>CSS</code>
+<code>JavaScript</code>
+<code>Database</code>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>03. Wireless Solar EV Charging</h3>
+
+<strong>First Prize</strong>
+
+<p>Industrial Hackathon</p>
+
+<p>Wireless solar-powered electric vehicle charging prototype integrating embedded systems and sustainable mobility technologies.</p>
+
+<code>IoT</code>
+<code>Embedded Systems</code>
+<code>Power Systems</code>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04. Pomegranate Disease Detection</h3>
+
+<strong>Deep Learning Project</strong>
+
+<p>Computer vision system using convolutional neural networks to detect diseases from pomegranate leaf and fruit images.</p>
+
+<code>Python</code>
+<code>TensorFlow</code>
+<code>OpenCV</code>
+<code>CNN</code>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+<h3>05. Smart Waste Management System</h3>
+
+<strong>Machine Learning & Sustainability</strong>
+
+<p>Data-driven web application supporting intelligent waste tracking, segregation and sustainable waste handling.</p>
+
+<code>Python</code>
+<code>Machine Learning</code>
+<code>Web Technologies</code>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Explore project contributions and technical details</b></summary>
+
+### VyaparPilot AI
+
+- AI-powered processing of WhatsApp and email enquiries.
+- Automated GST-compliant quotation generation.
+- Deterministic pricing and business rule validation.
+- Stock and margin guardrails.
 - Containerized application architecture.
-- Frontend and backend integration.
 
-**Technology Stack**
+### Microgrid Monitoring System
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6)
-![Gemini API](https://img.shields.io/badge/Gemini_API-0F172A?style=flat-square&logo=googlegemini&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED)
+- Real-time sensor data visualization.
+- Voltage, current and power consumption monitoring.
+- Interactive telemetry dashboard.
+- Energy system diagnostics.
 
-[View Source Code](https://github.com/Kartikunde/VyaparPilot)
+### Wireless Solar EV Charging Station
 
----
+- Wireless solar charging prototype.
+- Hardware and software integration.
+- Embedded system implementation.
+- Sustainable mobility demonstration.
 
-### 02 — Microgrid Monitoring System
+### Pomegranate Disease Detection
 
-**First Prize — Ignite Startup Pitching Competition**
+- CNN-based image classification.
+- OpenCV image preprocessing.
+- Data augmentation.
+- Early disease detection from agricultural images.
 
-A real-time IoT telemetry dashboard developed to monitor energy systems and support data-driven energy management.
+### Smart Waste Management System
 
-**Key Contributions**
+- Data-driven waste tracking.
+- Machine learning integration.
+- Web-based waste management.
+- Sustainable waste segregation.
 
-- Developed an interactive real-time monitoring dashboard.
-- Visualized voltage, current and power consumption.
-- Integrated sensor data with web-based monitoring.
-- Supported system diagnostics and energy decisions.
-
-**Technology Stack:** IoT · HTML5 · CSS3 · JavaScript · Database Integration
-
----
-
-### 03 — Wireless Solar EV Charging Station
-
-**First Prize — Industrial Hackathon**
-
-A sustainable electric vehicle charging prototype integrating renewable energy and wireless power transfer.
-
-**Key Contributions**
-
-- Designed and demonstrated a wireless solar charging prototype.
-- Integrated hardware and software components.
-- Contributed to embedded system implementation.
-- Presented a practical solution for sustainable mobility.
-
-**Technology Stack:** IoT · Embedded Systems · Power Systems · Hardware-Software Integration
-
----
-
-### 04 — AI-Based Pomegranate Disease Detection
-
-**Deep Learning and Computer Vision Project**
-
-A CNN-based image classification system designed to identify diseases from pomegranate leaf and fruit images.
-
-**Key Contributions**
-
-- Developed a deep learning-based image classifier.
-- Implemented image preprocessing using OpenCV.
-- Applied data augmentation techniques.
-- Supported early agricultural disease detection.
-
-**Technology Stack:** Python · TensorFlow · OpenCV · Convolutional Neural Networks
-
----
-
-### 05 — Smart Waste Management System
-
-**Machine Learning and Sustainability Project**
-
-A data-driven web application designed to support sustainable waste management through intelligent tracking and segregation.
-
-**Key Contributions**
-
-- Developed a web-based waste management application.
-- Integrated data-driven waste tracking.
-- Applied machine learning concepts to waste segregation.
-- Focused on sustainable and automated waste handling.
-
-**Technology Stack:** Python · Machine Learning · Web Technologies
-
----
+</details>
 
 <div align="center">
 
-[![Repositories](https://img.shields.io/badge/Explore_All_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kartikunde?tab=repositories)
+[![Explore Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kartikunde?tab=repositories)
 
 </div>
 
-## Technical Expertise
+---
+
+## Technology Stack
+
+<div align="center">
 
 ### Programming Languages
 
-<p>
-<img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB"/>
-<img src="https://img.shields.io/badge/C-0F172A?style=for-the-badge&logo=c&logoColor=A8B9CC"/>
-<img src="https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=00599C"/>
-<img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6"/>
-<img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/R-0F172A?style=for-the-badge&logo=r&logoColor=276DC3"/>
-</p>
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=659AD2)
+![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=white)
+![R](https://img.shields.io/badge/R-0D1117?style=for-the-badge&logo=r&logoColor=276DC3)
 
 ### Artificial Intelligence & Machine Learning
 
-<p>
-<img src="https://img.shields.io/badge/TensorFlow-0F172A?style=for-the-badge&logo=tensorflow&logoColor=FF6F00"/>
-<img src="https://img.shields.io/badge/OpenCV-0F172A?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative_AI-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-0F172A?style=for-the-badge"/>
-</p>
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-0D1117?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-0D1117?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-0D1117?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0D1117?style=for-the-badge)
 
-### Frontend & Backend Development
+### Web & Application Development
 
-<p>
-<img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26"/>
-<img src="https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6"/>
-<img src="https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=009688"/>
-<img src="https://img.shields.io/badge/REST_APIs-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/API_Integration-0F172A?style=for-the-badge"/>
-</p>
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+![Flutter](https://img.shields.io/badge/Flutter-0D1117?style=for-the-badge&logo=flutter&logoColor=02569B)
+![REST API](https://img.shields.io/badge/REST_API-0D1117?style=for-the-badge)
 
 ### Database Technologies
 
-<p>
-<img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248"/>
-<img src="https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28"/>
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 
-### DevOps & Development Tools
+### Development & Deployment
 
-<p>
-<img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032"/>
-<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED"/>
-<img src="https://img.shields.io/badge/VS_Code-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Postman-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37"/>
-</p>
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
 
-### Mobile Development & Data Analytics
+### Data Analytics
 
-<p>
-<img src="https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&logo=flutter&logoColor=02569B"/>
-<img src="https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge&logoColor=F2C811"/>
-<img src="https://img.shields.io/badge/Tableau-0F172A?style=for-the-badge"/>
-</p>
+![Power BI](https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-0D1117?style=for-the-badge)
+
+</div>
 
 <details>
-<summary><b>Additional Technologies and Tools</b></summary>
+<summary><b>Additional technologies and tools</b></summary>
 
-<br>
-
-| Category | Technologies |
-|---|---|
-| Cloud & Deployment | AWS, Google Cloud, Vercel, Netlify, OpenStack |
-| Web Frameworks | Vue.js, Vite, SASS, React Native |
-| AI & Data Libraries | Keras, Matplotlib, SciPy, Streamlit |
+| Domain | Technologies |
+|:---|:---|
+| Cloud Computing | AWS, Google Cloud, OpenStack |
+| Deployment | Vercel, Netlify |
+| Frontend | Vue.js, Vite, SASS, React Native |
+| AI & Data Science | Keras, Matplotlib, SciPy, Streamlit |
 | Databases | Supabase |
-| DevOps & Build Tools | Jenkins, Apache, Maven, PowerShell |
-| API Tools | Swagger |
-| IoT & Hardware | Arduino, Raspberry Pi, NVIDIA |
-| Design Tools | Figma, Canva, Sketch |
+| DevOps | Jenkins, Apache, Maven, PowerShell |
+| API Documentation | Swagger |
+| Hardware & IoT | Arduino, Raspberry Pi, NVIDIA |
+| UI/UX Design | Figma, Canva, Sketch |
 
 </details>
 
 ---
 
-## Achievements & Recognition
+## Recognition
 
-| Recognition | Competition | Project |
+| Recognition | Event | Project |
 |:---|:---|:---|
-| **First Track Winner** | Pragyan National Hackathon | VyaparPilot AI |
-| **First Prize** | Ignite Startup Pitching Competition | Microgrid Monitoring System |
-| **First Prize** | Industrial Hackathon | Wireless Solar EV Charging Station |
+| 🥇 **First Track Winner** | Pragyan National Hackathon | VyaparPilot AI |
+| 🥇 **First Prize** | Ignite Startup Pitching Competition | Microgrid Monitoring |
+| 🥇 **First Prize** | Industrial Hackathon | Wireless Solar EV Charging |
 
-### Leadership
+### Technical Leadership
 
-Served as Team Leader across multiple national and industrial hackathons, coordinating project architecture, technical development, prototype demonstrations and technical presentations.
+Served as Team Leader across multiple national and industrial hackathons, coordinating:
+
+- Project architecture and technical development.
+- Team collaboration and task coordination.
+- Prototype implementation and demonstrations.
+- Technical presentations and solution pitching.
 
 ---
 
 ## Education
 
-### Bachelor of Technology — Computer Science Engineering
+<table>
+<tr>
+<td>
 
-**Sanjivani University, Kopargaon**  
-2024 – 2028
+<strong>Bachelor of Technology</strong>
 
-**CGPA:** 7.91 / 10
+Computer Science Engineering
+
+Sanjivani University, Kopargaon
+
+<code>2024 – 2028</code>
+
+</td>
+<td align="center">
+
+<h2>7.91</h2>
+
+CGPA / 10
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>Previous Academic Qualifications</b></summary>
-
-<br>
+<summary><b>Previous academic qualifications</b></summary>
 
 | Qualification | Institution | Year | Result |
-|---|---|---|---|
-| Higher Secondary Certificate | Nigmanand Junior College, Sambhajinagar | 2023 | 82.50% |
-| Secondary School Certificate | New English School, Shrirampur | 2021 | 83.40% |
+|:---|:---|:---:|:---:|
+| HSC | Nigmanand Junior College, Sambhajinagar | 2023 | 82.50% |
+| SSC | New English School, Shrirampur | 2021 | 83.40% |
 
 </details>
 
 ---
 
-## Professional Certifications
+## Certifications
 
-<details open>
-<summary><b>Indian Institute of Technology Bombay</b></summary>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br>
+<h3>IIT Bombay</h3>
 
-- [e-Yantra Certification](https://www.mooc.e-yantra.org/validate/5ae6db5b130dbda655a574c2ec4c360f9d3d52b5)
-- Entrepreneurship Bootcamp
+• e-Yantra Certification
 
-</details>
+• Entrepreneurship Bootcamp
 
-<details>
-<summary><b>MongoDB</b></summary>
+<a href="https://www.mooc.e-yantra.org/validate/5ae6db5b130dbda655a574c2ec4c360f9d3d52b5">Verify Credential →</a>
 
-<br>
+</td>
+<td width="50%" valign="top">
 
-- NoSQL Database Fundamentals
-- CRUD Operations
-- Data Modeling
-- Database Indexing
-- MongoDB Atlas
+<h3>MongoDB</h3>
 
-[View Credential](https://learn.mongodb.com/c/3qaCm8DwQ5CSuNtYSMfQHw)
+• NoSQL and CRUD Operations
 
-</details>
+• Data Modeling and Indexing
 
-<details>
-<summary><b>Nasscom & India AI Mission</b></summary>
+• MongoDB Atlas
 
-<br>
+<a href="https://learn.mongodb.com/c/3qaCm8DwQ5CSuNtYSMfQHw">Verify Credential →</a>
 
-- [Generative AI Fluency](https://www.futureskillsprime.in/iDH/user/credential/verification/32914?cd=25181204718)
-- [LLM for Young Developers](https://www.futureskillsprime.in/iDH/user/credential/view/32914-7fb8a55d-5600-11f1-9954-005056b48b54)
+</td>
+</tr>
 
-</details>
+<tr>
+<td width="50%" valign="top">
 
-<details>
-<summary><b>NPTEL</b></summary>
+<h3>Nasscom</h3>
 
-<br>
+• Generative AI Fluency
 
-- [Learning Analytics Tools](https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/127/noc25-ge70/Course/NPTEL25GE70S66100046010570764.pdf)
+• LLM for Young Developers
 
-</details>
+• India AI Mission
+
+<a href="https://www.futureskillsprime.in/iDH/user/credential/verification/32914?cd=25181204718">Verify Generative AI Credential →</a>
+
+<p>
+<a href="https://www.futureskillsprime.in/iDH/user/credential/view/32914-7fb8a55d-5600-11f1-9954-005056b48b54">View LLM Credential →</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>NPTEL</h3>
+
+• Learning Analytics Tools
+
+<a href="https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/127/noc25-ge70/Course/NPTEL25GE70S66100046010570764.pdf">Verify Credential →</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Current Learning & Development
+## Current Focus
 
-| Domain | Current Focus |
+| Learning Area | Focus |
 |:---|:---|
-| Data Structures & Algorithms | C++, Problem Solving, Algorithmic Thinking |
+| Data Structures & Algorithms | C++, Algorithmic Thinking, Problem Solving |
 | Artificial Intelligence | AI Engineering and Machine Learning |
-| Generative AI | Large Language Models and AI Applications |
-| Software Engineering | Application Architecture and Development |
-| Programming | Python and Core Programming Fundamentals |
-
----
-
-## Languages
-
-English · Hindi · Marathi · German (Basic)
+| Generative AI | LLM Applications and Intelligent Automation |
+| Software Engineering | Architecture and Application Development |
+| Open Source | Collaborative Development |
 
 ---
 
@@ -344,43 +460,47 @@ English · Hindi · Marathi · German (Basic)
 
 <div align="center">
 
+[![Followers](https://img.shields.io/github/followers/Kartikunde?style=for-the-badge&logo=github&color=0D1117&label=Followers)](https://github.com/Kartikunde?tab=followers)
+[![Stars](https://img.shields.io/github/stars/Kartikunde?style=for-the-badge&logo=github&color=0D1117&label=Stars)](https://github.com/Kartikunde?tab=repositories)
+
+<br>
+
 <a href="https://github.com/Kartikunde">
-<img src="https://img.shields.io/github/followers/Kartikunde?style=for-the-badge&logo=github&color=0F172A&label=Followers"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kartikunde&bg_color=0d1117&color=58a6ff&line=3b82f6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity"/>
 </a>
 
-<a href="https://github.com/Kartikunde?tab=repositories">
-<img src="https://img.shields.io/github/stars/Kartikunde?style=for-the-badge&logo=github&color=0F172A&label=Total%20Stars"/>
-</a>
+<br>
 
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com/?user=Kartikunde&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kartikunde&bg_color=0d1117&color=58a6ff&line=3b82f6&point=ffffff&area=true&hide_border=true" alt="GitHub Contribution Activity"/>
+[View My GitHub Contributions](https://github.com/Kartikunde#year-link-2026)
 
 </div>
 
 ---
 
-## Connect With Me
+## Languages
 
-I am interested in software engineering and artificial intelligence opportunities, meaningful technical collaborations, and projects that address real-world challenges.
-
-| Platform | Contact |
-|:---|:---|
-| Portfolio | [Visit Portfolio](https://developer-portfolio-five-gamma.vercel.app/) |
-| LinkedIn | [Kartik Unde](https://www.linkedin.com/in/kartik-unde-a98bb1305) |
-| GitHub | [Kartikunde](https://github.com/Kartikunde) |
-| Email | [kartikunde152005@gmail.com](mailto:kartikunde152005@gmail.com) |
+`English` · `Hindi` · `Marathi` · `German (Basic)`
 
 ---
 
+## Let's Build Something Meaningful
+
+I am open to software engineering internships, AI development opportunities, research projects and technical collaborations.
+
 <div align="center">
 
-**Engineering intelligent solutions through technology, innovation and continuous learning.**
+[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-five-gamma.vercel.app/)
 
-<sub>Thank you for visiting my profile.</sub>
+[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-unde-a98bb1305)
+
+[![Email](https://img.shields.io/badge/GET_IN_TOUCH-0D1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kartikunde152005@gmail.com)
+
+<br>
+
+---
+
+**Build with purpose. Engineer for impact.**
+
+<sub>Designed around technology, innovation and continuous learning.</sub>
 
 </div>
