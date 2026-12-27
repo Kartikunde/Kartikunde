@@ -1,4 +1,4 @@
-```html
+
 <!-- ================= HEADER ================= -->
 
 <p align="center">
@@ -98,7 +98,6 @@ I enjoy participating in hackathons, experimenting with emerging technologies an
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
 
 </div>
 
@@ -106,7 +105,7 @@ I enjoy participating in hackathons, experimenting with emerging technologies an
 
 ## 🚀 Featured Projects
 
-### 01. VyaparPilot AI
+### 01. 🤖 VyaparPilot AI
 
 🏆 **Pragyan National Hackathon — Track Winner**
 
@@ -114,17 +113,32 @@ An AI-powered business automation platform designed to help MSMEs generate GST-c
 
 **Technologies:** React · TypeScript · FastAPI · Gemini API · Docker
 
-[![Repository](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kartikunde/VyaparPilot)
+<p>
+<a href="https://github.com/Kartikunde/VyaparPilot">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-### 02. PropVest — Real Estate Platform
+---
+
+### 02. 🏡 PropVest — Real Estate Platform
 
 A full-stack real estate platform built to provide property-related functionality through a modern web application.
 
 **Technologies:** Angular · Express.js · TypeScript · Prisma · PostgreSQL
 
-[![Repository](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kartikunde/RealEstate)
+<p>
+<a href="https://github.com/Kartikunde/RealEstate">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://real-estate-rouge-delta.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-088395?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+</p>
 
-### 03. Microgrid Energy Monitoring System
+---
+
+### 03. ⚡ Microgrid Energy Monitoring System
 
 🥇 **Ignite Startup Pitching — First Prize**
 
@@ -132,7 +146,9 @@ An IoT-based monitoring dashboard designed to track voltage, current, power cons
 
 **Technologies:** IoT · JavaScript · HTML · CSS
 
-### 04. Wireless Solar EV Charging
+---
+
+### 04. 🔋 Wireless Solar EV Charging
 
 🥇 **Industrial Hackathon — First Prize**
 
@@ -140,22 +156,26 @@ A sustainable EV charging prototype combining solar energy, wireless power trans
 
 **Technologies:** IoT · Embedded Systems · Power Systems
 
-### 05. Pomegranate Disease Detection
+---
+
+### 05. 🌱 Pomegranate Disease Detection
 
 A deep learning and computer vision project focused on identifying diseases in pomegranate leaves and fruits through image classification.
 
 **Technologies:** Python · TensorFlow · OpenCV · CNN
 
-### 06. Smart Waste Management System
+---
+
+### 06. ♻️ Smart Waste Management System
 
 A data-driven application designed to support intelligent waste tracking, segregation and sustainable waste management.
 
 **Technologies:** Python · Machine Learning · Web Development
 
 <p align="center">
-  <a href="https://github.com/Kartikunde?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-071952?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://github.com/Kartikunde?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-071952?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </p>
 
 ---
@@ -196,7 +216,7 @@ Sanjivani University, Maharashtra, India
 **Previous Academic Qualifications**
 
 | Qualification | Institution | Result |
-|---|---|---:|
+|:---|:---|:---:|
 | HSC — 2023 | Nigmanand Junior College | 82.50% |
 | SSC — 2021 | New English School, Shrirampur | 83.40% |
 
@@ -205,7 +225,7 @@ Sanjivani University, Maharashtra, India
 ## 📜 Certifications
 
 | Organization | Certification |
-|---|---|
+|:---|:---|
 | IIT Bombay | e-Yantra |
 | IIT Bombay | Entrepreneurship Bootcamp |
 | MongoDB | NoSQL, CRUD, Data Modeling, Indexing & Atlas |
@@ -267,4 +287,3 @@ Sanjivani University, Maharashtra, India
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=37B7C3,088395,071952&height=120&section=footer" width="100%"/>
 </p>
-```
